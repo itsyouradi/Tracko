@@ -18,9 +18,18 @@ Tracko puts a fleet of buses on one live map. Drivers share their phone’s GPS 
 
 Arav signs in with his own Google account, enters **TR 102** and adds his route from MG Road to Indiranagar. He can edit or withdraw the request while he waits. Location sharing stays off.
 
-| Google sign-in | Bus and route | Awaiting approval |
-| :---: | :---: | :---: |
-| ![Sign in with Google on Android](screenshots/sign-in.png) | ![TR 102 with both route stops entered](screenshots/request.png) | ![Pending request with edit and withdraw actions](screenshots/waiting.png) |
+<table>
+  <thead><tr>
+    <th width="33%" align="center">Google sign-in</th>
+    <th width="33%" align="center">Bus and route</th>
+    <th width="33%" align="center">Awaiting approval</th>
+  </tr></thead>
+  <tbody><tr>
+    <td align="center" valign="top"><a href="screenshots/sign-in.png"><img src="screenshots/sign-in.png" alt="Sign in with Google on Android"></a></td>
+    <td align="center" valign="top"><a href="screenshots/request.png"><img src="screenshots/request.png" alt="TR 102 with both route stops entered"></a></td>
+    <td align="center" valign="top"><a href="screenshots/waiting.png"><img src="screenshots/waiting.png" alt="Pending request with edit and withdraw actions"></a></td>
+  </tr></tbody>
+</table>
 
 ### 2. Approve the assignment
 
@@ -32,9 +41,18 @@ The manager checks the email, bus number and route under **Requests**. Approving
 
 After approval, Arav adds his name, date of birth and an optional photo. While parked, he taps **Start sharing location** and allows precise GPS. On Android, sharing continues with the screen locked. He can stop from the app or the ongoing notification.
 
-| Approved profile | Before departure | Sharing live |
-| :---: | :---: | :---: |
-| ![Profile with an optional photo and the approved route](screenshots/profile.png) | ![Off-duty screen with Start sharing location](screenshots/ready.png) | ![Active trip showing GPS accuracy and Stop sharing](screenshots/trip.png) |
+<table>
+  <thead><tr>
+    <th width="33%" align="center">Approved profile</th>
+    <th width="33%" align="center">Before departure</th>
+    <th width="33%" align="center">Sharing live</th>
+  </tr></thead>
+  <tbody><tr>
+    <td align="center" valign="top"><a href="screenshots/profile.png"><img src="screenshots/profile.png" alt="Profile with an optional photo and the approved route"></a></td>
+    <td align="center" valign="top"><a href="screenshots/ready.png"><img src="screenshots/ready.png" alt="Off-duty screen with Start sharing location"></a></td>
+    <td align="center" valign="top"><a href="screenshots/trip.png"><img src="screenshots/trip.png" alt="Active trip showing GPS accuracy and Stop sharing"></a></td>
+  </tr></tbody>
+</table>
 
 ### 4. Follow the trip
 
@@ -76,9 +94,18 @@ Download [Tracko Driver for Android 8 or later](https://tracko-fleet.netlify.app
 
 The dashboard and driver app remember the theme on each device. Choose Neon black, Dark blue, Daylight, Forest or Plum.
 
-| Android download | Appearance | App updates |
-| :---: | :---: | :---: |
-| ![Android download and installation steps](screenshots/install.png) | ![Theme chooser with Forest selected](screenshots/appearance.png) | ![Tracko 2.2 update check in Plum](screenshots/updates.png) |
+<table>
+  <thead><tr>
+    <th width="33%" align="center">Install</th>
+    <th width="33%" align="center">Themes</th>
+    <th width="33%" align="center">App updates</th>
+  </tr></thead>
+  <tbody><tr>
+    <td align="center" valign="top"><a href="screenshots/install.png"><img src="screenshots/install.png" alt="Android download and installation steps"></a></td>
+    <td align="center" valign="top"><a href="screenshots/appearance.png"><img src="screenshots/appearance.png" alt="Theme chooser with Forest selected"></a></td>
+    <td align="center" valign="top"><a href="screenshots/updates.png"><img src="screenshots/updates.png" alt="Tracko 2.2 update check in Plum"></a></td>
+  </tr></tbody>
+</table>
 
 </details>
 
