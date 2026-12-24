@@ -1,7 +1,7 @@
 ![Tracko — Live bus tracking](screenshots/tracko.png)
 
 <p align="center">
-  <strong><a href="https://tracko-fleet.netlify.app/">Fleet dashboard</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://tracko-fleet.netlify.app/">Tracko website</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://tracko-fleet.netlify.app/download">Download for Android</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://tracko-fleet.netlify.app/driver">Driver web app</a></strong>
 </p>
@@ -84,6 +84,8 @@ Selecting **TR 102** zooms to the bus. The blue line shows recent positions rece
 </details>
 
 ## Install and update
+
+Start at the [Tracko homepage](https://tracko-fleet.netlify.app/). Explore three simulated buses, then choose **Log in** and continue with Google. Managers can open the dashboard. Drivers see their web app and the Android download. [Contact Tracko](https://tracko-fleet.netlify.app/#contact) for help.
 
 Download [Tracko Driver for Android 8 or later](https://tracko-fleet.netlify.app/download). Open the APK and choose **Install**. Drivers can also use the [web app](https://tracko-fleet.netlify.app/driver) with the tab open and the screen awake.
 
