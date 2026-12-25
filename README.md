@@ -87,14 +87,14 @@ Selecting **TR 102** zooms to the bus. The blue line shows recent positions rece
 
 Start at the [Tracko homepage](https://tracko-fleet.pages.dev/). Explore three simulated buses, then choose **Log in** and continue with Google. Managers can open the dashboard. Drivers see their web app and the Android download. [Contact Tracko](https://tracko-fleet.pages.dev/#contact) for help.
 
-Download [Tracko Driver for Android 8 or later](https://tracko-fleet.pages.dev/download). Open the APK and choose **Install**. Drivers can also use the [web app](https://tracko-fleet.pages.dev/driver) with the tab open and the screen awake.
+Download [Tracko Driver 2.5 for Android 8 or later](https://tracko-fleet.pages.dev/download). The same page offers the Passenger 1.2 APK. Open the APK and choose **Install**. Drivers can also use the [web app](https://tracko-fleet.pages.dev/driver) with the tab open and the screen awake.
 
 **Already installed?** Finish the trip and stop sharing. In Tracko 2.4 or later, tap **Check for updates**. When a new version appears, open the update page, download the APK and confirm **Update** in Android. For versions 2.0 through 2.3, [open the update page directly](https://tracko-fleet.pages.dev/download?update=1) once. Keep the existing app installed.
 
 <details>
-<summary><strong>View the download page, five themes and update check</strong></summary>
+<summary><strong>View the download page, six themes and update check</strong></summary>
 
-The dashboard and driver app remember the theme on each device. Choose Neon black, Dark blue, Daylight, Forest or Plum.
+The dashboard and driver app remember the theme on each device. Choose Neon black, AMOLED, Dark blue, Daylight, Forest or Plum.
 
 <table>
   <thead><tr>
@@ -105,7 +105,7 @@ The dashboard and driver app remember the theme on each device. Choose Neon blac
   <tbody><tr>
     <td align="center" valign="top"><a href="screenshots/install.png"><img src="screenshots/install.png" alt="Android download and installation steps"></a></td>
     <td align="center" valign="top"><a href="screenshots/appearance.png"><img src="screenshots/appearance.png" alt="Theme chooser with Forest selected"></a></td>
-    <td align="center" valign="top"><a href="screenshots/updates.png"><img src="screenshots/updates.png" alt="Tracko 2.2 update check in Plum"></a></td>
+    <td align="center" valign="top"><a href="screenshots/updates.png"><img src="screenshots/updates.png" alt="Tracko 2.5 update check in Plum"></a></td>
   </tr></tbody>
 </table>
 
