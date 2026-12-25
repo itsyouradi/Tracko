@@ -1,9 +1,9 @@
 ![Tracko — Live bus tracking](screenshots/tracko.png)
 
 <p align="center">
-  <strong><a href="https://tracko-fleet.netlify.app/">Tracko website</a></strong> &nbsp; · &nbsp;
-  <strong><a href="https://tracko-fleet.netlify.app/download">Download for Android</a></strong> &nbsp; · &nbsp;
-  <strong><a href="https://tracko-fleet.netlify.app/driver">Driver web app</a></strong>
+  <strong><a href="https://tracko-fleet.pages.dev/">Tracko website</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://tracko-fleet.pages.dev/download">Download for Android</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://tracko-fleet.pages.dev/driver">Driver web app</a></strong>
 </p>
 
 Tracko puts a fleet of buses on one live map. Drivers share their phone’s GPS during a trip. Managers can see who’s driving each bus, how fast it’s moving and when the last GPS update arrived.
@@ -85,11 +85,11 @@ Selecting **TR 102** zooms to the bus. The blue line shows recent positions rece
 
 ## Install and update
 
-Start at the [Tracko homepage](https://tracko-fleet.netlify.app/). Explore three simulated buses, then choose **Log in** and continue with Google. Managers can open the dashboard. Drivers see their web app and the Android download. [Contact Tracko](https://tracko-fleet.netlify.app/#contact) for help.
+Start at the [Tracko homepage](https://tracko-fleet.pages.dev/). Explore three simulated buses, then choose **Log in** and continue with Google. Managers can open the dashboard. Drivers see their web app and the Android download. [Contact Tracko](https://tracko-fleet.pages.dev/#contact) for help.
 
-Download [Tracko Driver for Android 8 or later](https://tracko-fleet.netlify.app/download). Open the APK and choose **Install**. Drivers can also use the [web app](https://tracko-fleet.netlify.app/driver) with the tab open and the screen awake.
+Download [Tracko Driver for Android 8 or later](https://tracko-fleet.pages.dev/download). Open the APK and choose **Install**. Drivers can also use the [web app](https://tracko-fleet.pages.dev/driver) with the tab open and the screen awake.
 
-**Already installed?** Finish the trip and stop sharing. In Tracko 2.2 or later, tap **Check for updates**. When a new version appears, open the update page, download the APK and confirm **Update** in Android. For versions 2.0 and 2.1, [open the update page directly](https://tracko-fleet.netlify.app/download?update=1) once. Keep the existing app installed.
+**Already installed?** Finish the trip and stop sharing. In Tracko 2.4 or later, tap **Check for updates**. When a new version appears, open the update page, download the APK and confirm **Update** in Android. For versions 2.0 through 2.3, [open the update page directly](https://tracko-fleet.pages.dev/download?update=1) once. Keep the existing app installed.
 
 <details>
 <summary><strong>View the download page, five themes and update check</strong></summary>
@@ -119,6 +119,6 @@ The dashboard and driver app remember the theme on each device. Choose Neon blac
 
 ## Project
 
-Tracko pairs a React and TypeScript dashboard with an Android app built in Java. Firebase handles Google sign-in and live updates. Netlify hosts the dashboard and Android downloads. This repository contains the public product tour. The application source is private.
+Tracko pairs a React and TypeScript dashboard with an Android app built in Java. Firebase handles Google sign-in and live updates. Cloudflare Pages hosts the dashboard and Android downloads. This repository contains the public product tour. The application source is private.
 
 Map rendering by [MapLibre](https://maplibre.org/) and [Leaflet](https://leafletjs.com/). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/).
